@@ -1,0 +1,5 @@
+{
+  "name": "Invoice Automation Dashboard",
+  "description": "A dashboard for automating invoice and receipt generation with automatic date and numbering.",
+  "requestFramePermissions": []
+}
